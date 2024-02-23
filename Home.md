@@ -1,9 +1,6 @@
 ## Here are some examples of discussions users might find helpful to start with: 😉 
 
 
-<img width="894" alt="Screenshot 2023-03-27 at 1 58 10 PM" src="https://user-images.githubusercontent.com/57203140/228065020-39c0efa0-6268-40ee-a39d-8621265d37ce.png">
-
-
-<img width="894" alt="Screenshot 2023-03-27 at 2 01 42 PM" src="https://user-images.githubusercontent.com/57203140/228065726-38ef1676-c77b-4f85-9e2c-2e44a5bc51c2.png">
-
-<img width="926" alt="image (1)" src="https://user-images.githubusercontent.com/57203140/228068041-ad5ba3c9-2872-4658-b41d-3e174b8fe34b.png">
+<img width="893" alt="Screenshot 2024-02-23 at 2 59 16 PM" src="https://github.com/fimio-xyz/feedback/assets/57203140/ca179ec8-d200-42c5-9083-cd4e193c9e58">
+<img width="893" alt="Screenshot 2024-02-23 at 3 04 53 PM" src="https://github.com/fimio-xyz/feedback/assets/57203140/242de829-7258-4154-a695-4e8a43357e58">
+<img width="895" alt="Screenshot 2024-02-23 at 3 11 07 PM" src="https://github.com/fimio-xyz/feedback/assets/57203140/477ebf74-8c3c-4e9d-9145-6639bdef627d">
